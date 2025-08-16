@@ -37,3 +37,15 @@ What is 25 * 7 + 100?
 
 
 Agent → The result is 275
+
+CalculatorTool → Safely evaluates math expressions.
+
+SimpleAgent → Stores memory + uses the tool to get answers.
+
+Streamlit UI → Lets you type queries, runs agent, and shows memory.
+
+This is a toy agent (no LLM). But it demonstrates:
+
+Agent structure (tools, memory, run loop).
+
+How to expand later → you can plug in Ollama/OpenAI, add new tools, etc.
